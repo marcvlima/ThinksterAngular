@@ -9,7 +9,7 @@ angular.module('functionalities', [])
 .directive("leaving", function(){
    return function(scope, element) {
        element.bind("mouseleave", function(){
-           console.log("Mouse has leaved the div");
+           console.log("Mouse has left the div");
        });
    };
 });
